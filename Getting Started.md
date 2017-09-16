@@ -100,6 +100,8 @@ WIO_CALLBACK(cb) {
 
         printf("Handle for function test: %d", test_handle);
     }
+
+    return WIO_OK;
 }
 ```
 
@@ -108,7 +110,7 @@ Somewhere else:
 ```c
 //Query function handle
 urpc_get_func(
-    &handle,
+    &caller,
     "test",
     NULL,
     cb
@@ -162,7 +164,7 @@ Somewhere else:
 uint16_t arg = 1;
 //Do RPC
 urpc_call(
-    caller,
+    &caller,
     test_handle,
     URPC_SIG(1, URPC_TYPE_U16),
     URPC_ARG(&arg),

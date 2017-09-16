@@ -8,7 +8,7 @@ u-RPC is a remote procedure call (RPC) framework that enables communication betw
 * Server: The server side of the framework is implemented as a Python package. To install it, go to [`python`](https://github.com/lqf96/u-rpc/tree/master/python) directory and run `./setup.py install` there.
 * Client: There are two ways to use the client side code.
   - Using the built library  
-  You can build the u-RPC static library by running `make urpc-static` or the dynamic library by running `make urpc-dyn` inside the [`c`](https://github.com/lqf96/u-rpc/tree/master/c) directory. To build your own program, remember to add the [`c`](https://github.com/lqf96/u-rpc/tree/master/c) directory to the include and library directories. Here is a simple command line example:
+  You can build the u-RPC static library by running `make static` or the dynamic library by running `make dynamic` inside the [`c`](https://github.com/lqf96/u-rpc/tree/master/c) directory. To build your own program, remember to add the [`c`](https://github.com/lqf96/u-rpc/tree/master/c) directory to the include and library directories. Here is a simple command line example:
 
   ```sh
   cc -I/path/to/urpc/c -o example example.c -L/path/to/urpc/c -lurpc
